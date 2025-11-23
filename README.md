@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm Emmanuel E. 👋
 
-<!--
-**Ewaleifohemmanuel1-max/Ewaleifohemmanuel1-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Systems Engineer & Notion Architect** based in Nigeria.
+I specialize in turning chaos into structured, automated systems using No-Code tools and API integrations.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on: **Automated Client Segmentation Systems (Zapier Paths)**
+- ⚡ Fun fact: I turn 1-hour administrative tasks into 5-second automated workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🛠 Tech Stack**
+- **Databases:** Notion, Airtable, SQL
+- **Automation:** Zapier, Google Apps Script
+- **Engineering:** Civil & Computer Engineering Background
+
+---
+👉 [**Hire me on Upwork**](https://www.upwork.com/freelancers/~012dab05d050459cf5)
